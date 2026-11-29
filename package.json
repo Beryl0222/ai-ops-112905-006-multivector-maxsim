@@ -8,6 +8,8 @@
   },
   "scripts": {
     "test": "node --test",
-    "inspect": "node src/inspect.mjs data/scene.json"
+    "inspect": "node src/inspect.mjs data/scene.json",
+    "evaluate": "node src/run-session.mjs data/scene.json",
+    "solve": "node src/run-session.mjs data/scene.json --solve"
   }
 }
